@@ -184,7 +184,9 @@
       "https://openai.com/business/customer-stories/clay-plugins-openai",
       "https://openai.com/business/customer-stories/netomi-2026",
       "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "https://openai.com/business/customer-stories/smart-biz-it-dots"
+      "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "https://openai.com/index/openai-aws-reinvent-2026"
     ],
     "anthropic": [
       "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
@@ -249,7 +251,9 @@
       "https://deepmind.google/blog/introducing-gemini-4-neon/",
       "https://deepmind.google/blog/genie-4-is-now-available/",
       "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+      "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     ],
     "google-ai": [
       "https://blog.google/innovation-and-ai/technology/research/google-beam-expansion/",
@@ -367,7 +371,21 @@
       "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
       "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/",
       "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
-      "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/"
+      "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+      "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+      "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
     ],
     "softbank": [
       "https://group.softbank/news/press/20260924",
@@ -464,7 +482,8 @@
       "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
       "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
       "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/",
-      "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/"
+      "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/",
+      "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/"
     ],
     "sakana": [
       "https://sakana.ai/frontier-intelligence-group/",
@@ -612,7 +631,9 @@
       "https://sakana.ai/namazu-small/",
       "https://sakana.ai/marlin-update-2/",
       "https://sakana.ai/agentic-scientist/",
-      "https://sakana.ai/sakana-defense/"
+      "https://sakana.ai/sakana-defense/",
+      "https://sakana.ai/startup-program/",
+      "https://sakana.ai/sakana-ai-app/"
     ]
   }
 }
