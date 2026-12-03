@@ -186,7 +186,16 @@
       "https://openai.com/index/people-must-remain-in-control-of-the-future",
       "https://openai.com/business/customer-stories/smart-biz-it-dots",
       "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "https://openai.com/index/openai-aws-reinvent-2026"
+      "https://openai.com/index/openai-aws-reinvent-2026",
+      "https://openai.com/index/how-we-measure-alignment",
+      "https://openai.com/business/customer-stories/intuit",
+      "https://openai.com/business/customer-stories/pillsbury",
+      "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "https://openai.com/business/customer-stories/leave-a-nest",
+      "https://openai.com/index/expanding-our-salesforce-partnership",
+      "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "https://openai.com/business/customer-stories/godaddy",
+      "https://openai.com/business/customer-stories/momentic"
     ],
     "anthropic": [
       "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
@@ -224,7 +233,8 @@
       "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
       "https://www.anthropic.com/news/roadshow-launch",
       "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-      "https://www.anthropic.com/news/ipo-close"
+      "https://www.anthropic.com/news/ipo-close",
+      "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
     ],
     "deepmind": [
       "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
@@ -280,7 +290,9 @@
       "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
       "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
       "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+      "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
     ],
     "nvidia": [
       "https://blogs.nvidia.com/blog/nvidia-life-sakeena-fiza/",
@@ -385,7 +397,10 @@
       "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
       "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
       "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
-      "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
+      "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"
     ],
     "softbank": [
       "https://group.softbank/news/press/20260924",
@@ -483,7 +498,10 @@
       "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
       "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/",
       "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/",
-      "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/"
+      "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/",
+      "https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/",
+      "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+      "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/"
     ],
     "sakana": [
       "https://sakana.ai/frontier-intelligence-group/",
