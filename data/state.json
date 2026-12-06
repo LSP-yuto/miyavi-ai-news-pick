@@ -197,7 +197,8 @@
       "https://openai.com/business/customer-stories/godaddy",
       "https://openai.com/business/customer-stories/momentic",
       "https://openai.com/index/expanding-ai-access-california-government",
-      "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+      "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "https://openai.com/index/joint-statement-recent-advances-cryptography"
     ],
     "anthropic": [
       "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
@@ -236,7 +237,8 @@
       "https://www.anthropic.com/news/roadshow-launch",
       "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
       "https://www.anthropic.com/news/ipo-close",
-      "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+      "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "https://www.anthropic.com/news/joint-statement-cryptography"
     ],
     "deepmind": [
       "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
