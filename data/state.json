@@ -198,7 +198,10 @@
       "https://openai.com/business/customer-stories/momentic",
       "https://openai.com/index/expanding-ai-access-california-government",
       "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "https://openai.com/index/vulnerability-response-with-ai",
+      "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "https://openai.com/index/millennium-expands-openai-access"
     ],
     "anthropic": [
       "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
@@ -267,7 +270,8 @@
       "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
     ],
     "google-ai": [
       "https://blog.google/innovation-and-ai/technology/research/google-beam-expansion/",
@@ -298,7 +302,9 @@
       "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
       "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+      "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
     ],
     "nvidia": [
       "https://blogs.nvidia.com/blog/nvidia-life-sakeena-fiza/",
@@ -410,7 +416,8 @@
       "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
       "https://blogs.nvidia.com/blog/grid-data-centers/",
       "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-      "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+      "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
     ],
     "softbank": [
       "https://group.softbank/news/press/20260924",
@@ -457,7 +464,8 @@
       "https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work/",
       "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/",
       "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/",
-      "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/"
+      "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
+      "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
     ],
     "meta": [
       "https://about.fb.com/news/2026/09/new-features-for-meta-ray-ban-display-navigation-hologram/",
@@ -517,7 +525,10 @@
       "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
       "https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/",
       "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-      "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/"
+      "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
+      "https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/",
+      "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
+      "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/"
     ],
     "sakana": [
       "https://sakana.ai/frontier-intelligence-group/",
