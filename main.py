@@ -14,7 +14,7 @@ from pathlib import Path
 
 import yaml
 
-from src import build, fetch, summarize
+from src import build, fetch, quote, summarize
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
@@ -67,6 +67,13 @@ def run(cfg: dict) -> None:
     held = sum(1 for l in logs if l.get("status") == "held")
     print(f"[done] 公開 {len(published)} / 保留 {held} / 対象 {len(items)}")
 
+    try:
+        today_headlines = [it["headline"] for it in load_json(day_path, [])]
+        picked = quote.select(cfg, today, today_headlines, DATA / "quotes")
+        print(f"  [quote] {picked['text'] if picked else '選定なし'}")
+    except Exception as ex:  # 名言機能の失敗でニュース公開を止めない(REQ-DATA-003)
+        print(f"  [quote] エラーのためスキップ: {ex}")
+
 
 def demo(cfg: dict) -> None:
     demo_dir = ROOT / "demo_data"
@@ -86,12 +93,18 @@ def demo(cfg: dict) -> None:
          "for_solo": "サンプルです。個人でも高性能な処理を使える環境が広がるかもしれません。"},
     ]
     save_json(demo_dir / f"{today}.json", sample)
-    build.build(cfg, items_dir=demo_dir, out_dir=ROOT / "site_demo")
+    save_json(demo_dir / "quotes" / f"{today}.json", {
+        "id": "K001", "text": "塞翁が馬", "source": "『淮南子』(中国の故事)",
+        "meaning": "幸運も不幸も、この先どう転ぶかは誰にも分からない",
+        "tags": ["転換", "逆境", "運"], "date": today,
+    })
+    build.build(cfg, items_dir=demo_dir, out_dir=ROOT / "site_demo", quotes_dir=demo_dir / "quotes")
 
 
 if __name__ == "__main__":
     cfg = yaml.safe_load((ROOT / "config" / "sources.yaml").read_text(encoding="utf-8"))
     cfg["glossary"] = yaml.safe_load((ROOT / "config" / "glossary.yaml").read_text(encoding="utf-8"))["terms"]
+    cfg["quotes"] = yaml.safe_load((ROOT / "config" / "quotes.yaml").read_text(encoding="utf-8"))["quotes"]
     if "--demo" in sys.argv:
         demo(cfg)
     elif "--build" in sys.argv:

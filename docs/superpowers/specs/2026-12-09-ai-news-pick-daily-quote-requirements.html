@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>要件定義書 — AIニュースピック・1日1言(名言/格言/四字熟語)</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans JP","Inter",system-ui,sans-serif;
+  background:#f8fafc;color:#1e293b;font-size:.9375rem;line-height:1.7}
+.doc-header{background:linear-gradient(135deg,#1d4ed8,#4338ca);color:#fff;
+  padding:2rem 1.75rem 1.5rem;border-radius:0 0 14px 14px}
+.doc-header .doc-type{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  opacity:.75;margin-bottom:.35rem}
+.doc-header h1{font-size:1.4rem;font-weight:800;letter-spacing:-.02em;margin-bottom:.75rem}
+.doc-header .meta{display:flex;gap:1.25rem;flex-wrap:wrap;font-size:.8rem;opacity:.88}
+.badge{display:inline-block;font-size:.7rem;font-weight:700;padding:.2em .65em;border-radius:999px;white-space:nowrap}
+.badge-draft{background:rgba(255,255,255,.22);color:#fff}
+.badge-score{background:#16a34a;color:#fff}
+.kpi-row{display:flex;gap:.6rem;flex-wrap:wrap;padding:1rem 1.5rem;
+  background:#fff;border-bottom:1px solid #e2e8f0;margin-bottom:1.5rem}
+.kpi{flex:1;min-width:110px;text-align:center;padding:.55rem .7rem;
+  background:#f8fafc;border-radius:8px;border:1px solid #e2e8f0}
+.kpi-val{font-size:1.05rem;font-weight:800;color:#1d4ed8;display:block}
+.kpi-label{font-size:.68rem;color:#64748b;margin-top:.1rem}
+.wrap{max-width:900px;margin:0 auto;padding:0 1rem 5rem}
+.sec-head{background:linear-gradient(135deg,#334155,#475569);color:#fff;
+  border-radius:8px;padding:.65rem 1.1rem;margin:1.75rem 0 .5rem;
+  display:flex;align-items:center;gap:.5rem}
+.sec-head h2{font-size:.95rem;font-weight:700;color:#fff!important;margin:0}
+.sec-num{font-size:.72rem;opacity:.7;font-weight:600;white-space:nowrap}
+.section{background:#fff;border-radius:8px;padding:1rem 1.25rem;
+  margin:.5rem 0 1rem;box-shadow:0 1px 3px rgba(0,0,0,.06);border:1px solid #e2e8f0}
+h3{font-size:.9rem;font-weight:700;margin:.9rem 0 .35rem;color:#334155}
+p{margin:.4rem 0;color:#334155}
+ul,ol{margin:.4rem 0 .4rem 1.25rem}
+li{margin:.2rem 0;color:#334155}
+table{width:100%;border-collapse:collapse;font-size:.875rem;background:#fff;
+  border-radius:8px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.06);margin:.75rem 0}
+th{background:#334155;color:#fff!important;padding:.55rem .9rem;text-align:left;
+  font-weight:600;font-size:.8rem}
+td{padding:.5rem .9rem;border-bottom:1px solid #e9ecef;vertical-align:top;color:#1e293b}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:#f8fafc}
+code{background:#f1f5f9;padding:1px 5px;border-radius:4px;font-size:.83em;color:#334155}
+.risk-H{color:#dc2626;font-weight:700}
+.risk-M{color:#d97706;font-weight:700}
+.risk-L{color:#16a34a}
+.req-id{font-family:monospace;font-size:.8rem;background:#eff6ff;color:#1d4ed8;
+  padding:1px 6px;border-radius:4px;white-space:nowrap}
+.prio-must{color:#dc2626;font-weight:700}
+.prio-should{color:#d97706;font-weight:600}
+.prio-could{color:#6b7280}
+.note{font-size:.8125rem;color:#64748b;margin-top:.5rem;line-height:1.6}
+</style>
+</head>
+<body>
+
+<div class="doc-header">
+  <div class="doc-type">要件定義書 / Phase 1</div>
+  <h1>AIニュースピック — 1日1言(名言・格言・四字熟語)機能</h1>
+  <div class="meta">
+    <span>📅 2026-12-09</span>
+    <span>✍️ Claude Code</span>
+    <span class="badge badge-draft">Draft</span>
+    <span class="badge badge-score">C.U.T.E. 100/100</span>
+  </div>
+</div>
+
+<div class="kpi-row">
+  <div class="kpi"><span class="kpi-val">6</span><div class="kpi-label">In-scope 機能数(REQ)</div></div>
+  <div class="kpi"><span class="kpi-val">明日〜</span><div class="kpi-label">リリース目標</div></div>
+  <div class="kpi"><span class="kpi-val">Python / GitHub Actions</span><div class="kpi-label">主要技術</div></div>
+  <div class="kpi"><span class="kpi-val">GitHub Pages(静的)</span><div class="kpi-label">動作環境</div></div>
+</div>
+
+<div class="wrap">
+
+<div class="sec-head"><span class="sec-num">①</span><h2>目的・背景（Why）</h2></div>
+<div class="section">
+<p>AIニュースピックに「毎日1つの名言・格言・四字熟語」を加える。これはKPIで測る施策ではない。記事を読みに来る人の中には、何かに行き詰まっていたり、答えを探している人もいる。そうした人の背中を少しでも押せる一言を、ニュースとは別枠で静かに置いておくことが目的。</p>
+<h3>成功基準</h3>
+<ul>
+  <li>数値目標は設けない(意図的)。「実在の言葉を、出典付きで、毎日1つ、途切れず出し続ける」こと自体を完成の条件とする</li>
+</ul>
+</div>
+
+<div class="sec-head"><span class="sec-num">②</span><h2>ユーザー像（Who）</h2></div>
+<div class="section">
+<table>
+<thead><tr><th>ロール</th><th>想定ユーザー</th><th>主な操作</th><th>権限</th></tr></thead>
+<tbody>
+  <tr><td>サイト読者</td><td>AI業界ニュースを読みに来る人。一部は仕事や状況に行き詰まり何かを探している</td><td>トップページを閲覧するのみ</td><td>閲覧のみ</td></tr>
+  <tr><td>オーナー・運用者</td><td>ユウト本人</td><td>名言ストックの用意・月次でのログ確認</td><td>リポジトリ管理者</td></tr>
+</tbody>
+</table>
+<p class="note">読者からの操作(クリック・シェア等)は今回スコープに含めない(NG-001)。</p>
+</div>
+
+<div class="sec-head"><span class="sec-num">③</span><h2>利用環境（Where）</h2></div>
+<div class="section">
+<table>
+<thead><tr><th>項目</th><th>内容</th></tr></thead>
+<tbody>
+  <tr><td>実行環境</td><td>既存のGitHub Actions(daily-news-pick、毎朝6時JST)に処理を追加</td></tr>
+  <tr><td>公開環境</td><td>既存の静的サイト(GitHub Pages)トップページに表示を追加</td></tr>
+  <tr><td>言語</td><td>日本語のみ(ASM-004)</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="sec-head"><span class="sec-num">④</span><h2>機能要件（What）</h2></div>
+<div class="section">
+<h3>In-scope（今回の開発対象）</h3>
+<table>
+<thead><tr><th>#</th><th>機能</th><th>説明</th></tr></thead>
+<tbody>
+  <tr><td>F-01</td><td>名言ストックの作成</td><td>四字熟語辞典・名言集など実在の出典に基づく数百件規模のストックを事前に用意する(REQ-DATA-001)</td></tr>
+  <tr><td>F-02</td><td>日次選定処理</td><td>その日のニュースの傾向を踏まえ、ストックから未使用の1件をClaude Haikuが選ぶ(REQ-DATA-002)</td></tr>
+  <tr><td>F-03</td><td>失敗時のフォールバック</td><td>選定に失敗してもニュース本体の公開は止めない(REQ-DATA-003)</td></tr>
+  <tr><td>F-04</td><td>同日再実行の冪等性</td><td>同じ日に複数回実行しても名言は上書きされない(REQ-DATA-004)</td></tr>
+  <tr><td>F-05</td><td>サイト表示</td><td>トップページ上部に、記事一覧とは別枠で本文＋出典のみ表示(REQ-UI-001)</td></tr>
+</tbody>
+</table>
+<h3>Out-of-scope（今回の対象外）</h3>
+<ul>
+  <li>NG-001: シェアボタン・お気に入り等のインタラクティブUI</li>
+  <li>NG-002: クリック率・閲覧時間などのKPI計測</li>
+  <li>NG-003: 英語など他言語の名言・原文併記</li>
+</ul>
+</div>
+
+<div class="sec-head"><span class="sec-num">⑤</span><h2>スケジュール・マイルストーン（When）</h2></div>
+<div class="section">
+<table>
+<thead><tr><th>マイルストーン</th><th>目標</th><th>内容</th></tr></thead>
+<tbody>
+  <tr><td>要件定義</td><td>完了</td><td>本書(2026-12-09)</td></tr>
+  <tr><td>モックアップ〜実装〜リリース</td><td>明日(2026-12-10)以降、できるだけ早く</td><td>Phase 2〜3を通してそのまま本番反映</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="sec-head"><span class="sec-num">⑥</span><h2>可用性・運用方針（簡易）</h2></div>
+<div class="section">
+<p>本機能はVPSやサーバーを持たない静的サイト(GitHub Pages)＋GitHub Actionsへの追加であり、個人プロジェクトのため、エンタープライズ向けの可用性設計・バックアップ設計・パッチ適用方針・見積もり/提案書セクションは本書では省略する(ユーザー合意済み)。</p>
+<ul>
+  <li>既存の運用(月1回ログをざっと確認)をそのまま拡張して使う</li>
+  <li>新規のシークレット・外部APIは追加しない(既存の<code>ANTHROPIC_API_KEY</code>を再利用)</li>
+</ul>
+</div>
+
+<div class="sec-head"><span class="sec-num">⑦</span><h2>リスク・懸念事項</h2></div>
+<div class="section">
+<table>
+<thead><tr><th>リスク</th><th>影響度</th><th>対策</th></tr></thead>
+<tbody>
+  <tr><td>Claude Haikuが実在しない名言を作って誤った出典を付ける(ハルシネーション)</td><td class="risk-M">M</td><td>その場で自由生成させず、事前に用意した実在の出典付きストックから選ぶだけにする(REQ-DATA-001/002)</td></tr>
+  <tr><td>名言機能の不具合が既存のニュース公開を止める</td><td class="risk-M">M</td><td>失敗時フォールバックを要件化(REQ-DATA-003)</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="sec-head"><span class="sec-num">⑧</span><h2>要件一覧（REQ-ID）</h2></div>
+<div class="section">
+<table>
+<thead>
+  <tr>
+    <th style="width:14%">REQ-ID</th>
+    <th style="width:14%">カテゴリ</th>
+    <th style="width:42%">要件</th>
+    <th style="width:22%">受入基準</th>
+    <th style="width:8%">優先度</th>
+  </tr>
+</thead>
+<tbody>
+  <tr><td><code>REQ-DATA-001</code></td><td>データ</td><td>出典付きの実在の名言のみをストックとして保持</td><td>全件に出典が記載されている</td><td class="prio-must">Must</td></tr>
+  <tr><td><code>REQ-DATA-002</code></td><td>データ</td><td>日次でその日のニュース傾向を踏まえ未使用の1件を選定</td><td>直近30日の重複がない</td><td class="prio-must">Must</td></tr>
+  <tr><td><code>REQ-DATA-003</code></td><td>データ</td><td>選定失敗時もニュース公開を継続</td><td>名言失敗時もニュースは通常通り公開される</td><td class="prio-must">Must</td></tr>
+  <tr><td><code>REQ-DATA-004</code></td><td>データ</td><td>同日再実行で名言を上書きしない</td><td>当日ファイルが既存なら再選定しない</td><td class="prio-must">Must</td></tr>
+  <tr><td><code>REQ-UI-001</code></td><td>UI</td><td>トップページ上部に別枠で本文＋出典を表示</td><td>名言なしの日は枠自体を表示しない</td><td class="prio-must">Must</td></tr>
+  <tr><td><code>REQ-PERF-001</code></td><td>パフォーマンス</td><td>既存の日次実行時間を180秒以上増やさない</td><td>実行時間の増加が180秒未満</td><td class="prio-should">Should</td></tr>
+</tbody>
+</table>
+<p class="note" style="margin-top:.5rem">詳細はEARS形式の <code>2026-12-09-ai-news-pick-daily-quote-requirements.md</code>（C.U.T.E. 100/100）を参照。</p>
+</div>
+
+<div class="sec-head"><span class="sec-num">⑨</span><h2>Non-Goals（今回の対象外・明示的除外）</h2></div>
+<div class="section">
+<table>
+<thead>
+  <tr>
+    <th style="width:8%">#</th>
+    <th style="width:35%">やらないこと</th>
+    <th style="width:37%">除外理由</th>
+    <th style="width:20%">将来バージョン</th>
+  </tr>
+</thead>
+<tbody>
+  <tr><td>NG-001</td><td>シェアボタン・お気に入り等のインタラクティブUI</td><td>「言葉を静かに置く」ことが目的で、行動を強制する機能は方向性と逆</td><td>対象外</td></tr>
+  <tr><td>NG-002</td><td>クリック率・閲覧時間などのKPI計測</td><td>オーナーの意図として効果を数値化せず置いておくことを望んでいる</td><td>対象外</td></tr>
+  <tr><td>NG-003</td><td>英語など他言語の名言・原文併記</td><td>読者は日本語のみを想定</td><td>未定</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="sec-head"><span class="sec-num">⑩</span><h2>Assumption Log（前提・仮定）</h2></div>
+<div class="section">
+<table>
+<thead>
+  <tr>
+    <th style="width:8%">ID</th>
+    <th style="width:34%">前提/仮定の内容</th>
+    <th style="width:24%">検証方法</th>
+    <th style="width:9%">リスク</th>
+    <th style="width:13%">担当者</th>
+    <th style="width:12%">期限</th>
+  </tr>
+</thead>
+<tbody>
+  <tr><td>ASM-001</td><td>ストックは四字熟語辞典・名言集など実在の出典に基づき数百件規模で作成。逆境・適応・視点転換系(例:「塞翁が馬」「適者生存」)を多めに含める</td><td>オーナーが目視確認</td><td class="risk-M">M</td><td>ユウト</td><td>Phase 2</td></tr>
+  <tr><td>ASM-002</td><td>表示位置はトップページ上部、記事一覧とは別枠。本文＋出典のみ</td><td>モックアップで確認</td><td class="risk-L">L</td><td>-</td><td>Phase 2</td></tr>
+  <tr><td>ASM-003</td><td>保存先は<code>data/quotes/YYYY-MM-DD.json</code>、既存<code>data/items/</code>とは分離</td><td>実装レビュー時に確認</td><td class="risk-L">L</td><td>-</td><td>Phase 3</td></tr>
+  <tr><td>ASM-004</td><td>対応言語は日本語のみ</td><td>-</td><td class="risk-L">L</td><td>-</td><td>-</td></tr>
+</tbody>
+</table>
+</div>
+
+</div><!-- .wrap -->
+</body>
+</html>

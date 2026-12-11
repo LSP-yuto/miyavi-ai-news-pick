@@ -84,6 +84,9 @@ header.site nav a{font-size:14px;color:var(--muted)}
 .cta a.btn{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:4px}
 @media (prefers-color-scheme:dark){.cta a.btn{color:#0E1A19}}
 
+.quote-of-day{margin:32px 0;padding:24px;border-left:3px solid var(--mark);background:var(--card);border-radius:2px}
+.quote-of-day p.text{font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.5;margin:0}
+.quote-of-day p.source{margin:10px 0 0;font-size:13px;color:var(--muted)}
 .empty{padding:40px 0;color:var(--muted)}
 .archive li{margin:6px 0}
 footer{padding:32px 0 48px;font-size:13px;color:var(--muted)}
@@ -116,6 +119,13 @@ footer{padding:32px 0 48px;font-size:13px;color:var(--muted)}
     <h1>{{ hero_title }}</h1>
     <p>{{ hero_text }}</p>
   </section>
+  {% endif %}
+
+  {% if mode == "top" and quote %}
+  <aside class="quote-of-day">
+    <p class="text">{{ quote.text }}</p>
+    <p class="source">{{ quote.source }}</p>
+  </aside>
   {% endif %}
 
   {% if mode == "top" and quiet_today %}

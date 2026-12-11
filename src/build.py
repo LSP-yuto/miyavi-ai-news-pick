@@ -28,8 +28,23 @@ def _load_days(items_dir: Path) -> list[dict]:
     return days
 
 
-def build(cfg: dict, items_dir: Path | None = None, out_dir: Path | None = None) -> None:
+def _load_quote(quotes_dir: Path, today: str) -> dict | None:
+    f = quotes_dir / f"{today}.json"
+    if not f.exists():
+        return None
+    try:
+        data = json.loads(f.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return None
+    if not data.get("text") or not data.get("source"):
+        return None  # 本文または出典が欠けていたら表示しない
+    return data
+
+
+def build(cfg: dict, items_dir: Path | None = None, out_dir: Path | None = None,
+          quotes_dir: Path | None = None) -> None:
     items_dir = items_dir or ROOT / "data" / "items"
+    quotes_dir = quotes_dir or ROOT / "data" / "quotes"
     out = out_dir or ROOT / "site"
     if out.exists():
         shutil.rmtree(out)
@@ -43,6 +58,7 @@ def build(cfg: dict, items_dir: Path | None = None, out_dir: Path | None = None)
 
     today_str = datetime.now(JST).strftime("%Y-%m-%d")
     quiet_today = not days or days[0]["date"] != today_str
+    quote = _load_quote(quotes_dir, today_str)
 
     top = days[: site["top_days"]]
     if top:
@@ -52,7 +68,8 @@ def build(cfg: dict, items_dir: Path | None = None, out_dir: Path | None = None)
         hero_title, hero_text = site["title"], site["description"]
     (out / "index.html").write_text(tpl.render(
         mode="top", site=site, root="", page_title=site["title"], glossary=glossary,
-        hero_title=hero_title, hero_text=hero_text, days=top, quiet_today=quiet_today), encoding="utf-8")
+        hero_title=hero_title, hero_text=hero_text, days=top, quiet_today=quiet_today,
+        quote=quote), encoding="utf-8")
 
     for d in days:
         (out / "archive" / f"{d['date']}.html").write_text(tpl.render(
