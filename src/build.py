@@ -36,8 +36,8 @@ def _load_quote(quotes_dir: Path, today: str) -> dict | None:
         data = json.loads(f.read_text(encoding="utf-8"))
     except json.JSONDecodeError:
         return None
-    if not data.get("text") or not data.get("source"):
-        return None  # 本文または出典が欠けていたら表示しない
+    if not data.get("text") or not data.get("source") or not data.get("meaning"):
+        return None  # 本文・出典・意味のいずれかが欠けていたら表示しない
     return data
 
 
