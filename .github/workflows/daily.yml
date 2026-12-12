@@ -2,7 +2,7 @@ name: daily-news-pick
 
 on:
   schedule:
-    - cron: "0 21 * * *"   # 毎日 6:00(日本時間)
+    - cron: "7 23 * * *"   # 毎日 8:07(日本時間)。ちょうど0分/正時はGitHub側が混みやすく遅延しがちなので、あえて7分にずらしている
   workflow_dispatch:        # 手動実行ボタン
 
 permissions:
