@@ -28,6 +28,14 @@ def _load_days(items_dir: Path) -> list[dict]:
     return days
 
 
+def _pick_quiet_message(messages: list[str], today: str) -> str:
+    """何もなかった日のMiyavi紹介文を、日付で順番に回す(連日同じにならないよう決定的に選ぶ)。"""
+    if not messages:
+        return ""
+    y, m, dd = map(int, today.split("-"))
+    return messages[date(y, m, dd).toordinal() % len(messages)]
+
+
 def _load_quote(quotes_dir: Path, today: str) -> dict | None:
     f = quotes_dir / f"{today}.json"
     if not f.exists():
@@ -59,6 +67,7 @@ def build(cfg: dict, items_dir: Path | None = None, out_dir: Path | None = None,
     today_str = datetime.now(JST).strftime("%Y-%m-%d")
     quiet_today = not days or days[0]["date"] != today_str
     quote = _load_quote(quotes_dir, today_str)
+    quiet_message = _pick_quiet_message(site.get("quiet_day_messages", []), today_str) if quiet_today else ""
 
     top = days[: site["top_days"]]
     if top:
@@ -69,7 +78,7 @@ def build(cfg: dict, items_dir: Path | None = None, out_dir: Path | None = None,
     (out / "index.html").write_text(tpl.render(
         mode="top", site=site, root="", page_title=site["title"], glossary=glossary,
         hero_title=hero_title, hero_text=hero_text, days=top, quiet_today=quiet_today,
-        quote=quote), encoding="utf-8")
+        quote=quote, quiet_message=quiet_message), encoding="utf-8")
 
     for d in days:
         (out / "archive" / f"{d['date']}.html").write_text(tpl.render(
