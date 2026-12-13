@@ -208,7 +208,9 @@
       "https://openai.com/index/investing-in-san-francisco-housing",
       "https://openai.com/index/honoring-human-rights-defenders",
       "https://openai.com/policies/au-privacy-information",
-      "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+      "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "https://openai.com/index/introducing-gpt-6-3-astra",
+      "https://openai.com/business/customer-stories/mozilla-firefox-security"
     ],
     "anthropic": [
       "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
@@ -281,7 +283,8 @@
       "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
       "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
       "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
     ],
     "google-ai": [
       "https://blog.google/innovation-and-ai/technology/research/google-beam-expansion/",
