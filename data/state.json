@@ -210,7 +210,11 @@
       "https://openai.com/policies/au-privacy-information",
       "https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "https://openai.com/index/introducing-gpt-6-3-astra",
-      "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "https://openai.com/index/norad-tracks-santa-2026",
+      "https://openai.com/index/meet-skydive",
+      "https://openai.com/index/is-insurance-the-answer",
+      "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
     ],
     "anthropic": [
       "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
@@ -436,7 +440,8 @@
       "https://blogs.nvidia.com/blog/grid-data-centers/",
       "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
       "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-      "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+      "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
     ],
     "softbank": [
       "https://group.softbank/news/press/20260924",
