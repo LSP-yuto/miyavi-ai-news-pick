@@ -70,9 +70,14 @@ def build(cfg: dict, items_dir: Path | None = None, out_dir: Path | None = None,
     quiet_message = _pick_quiet_message(site.get("quiet_day_messages", []), today_str) if quiet_today else ""
 
     top = days[: site["top_days"]]
-    if top:
-        n = len(top[0]["items"])
+    if not quiet_today:
+        n = top[0]["items"].__len__()
         hero_title, hero_text = top[0]["label"], f"今朝のピックは{n}件です。{site['description']}"
+    elif days:
+        # 今日は基準を満たすニュースが無かった日。見出しは「今日」の日付のまま進めて、
+        # 自動実行が止まっていないことを示す(下に直近の有効なピックは引き続き表示する)
+        hero_title = _label(today_str)
+        hero_text = "今日はAI業界で、基準を満たす新しい動きがありませんでした。"
     else:
         hero_title, hero_text = site["title"], site["description"]
     (out / "index.html").write_text(tpl.render(
