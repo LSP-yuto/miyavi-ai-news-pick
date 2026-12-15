@@ -218,7 +218,10 @@
       "https://openai.com/index/enterprise-ai-in-2027",
       "https://openai.com/index/preserving-human-understanding",
       "https://openai.com/business/customer-stories/mixi-codex",
-      "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+      "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "https://openai.com/index/the-judgement-bubble",
+      "https://openai.com/index/dynamic-weird-machine-programming",
+      "https://openai.com/business/customer-stories/meesho-code-review-codex"
     ],
     "anthropic": [
       "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
@@ -259,7 +262,9 @@
       "https://www.anthropic.com/news/ipo-close",
       "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
       "https://www.anthropic.com/news/joint-statement-cryptography",
-      "https://www.anthropic.com/news/risk-report-updates"
+      "https://www.anthropic.com/news/risk-report-updates",
+      "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
     ],
     "deepmind": [
       "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
@@ -292,7 +297,10 @@
       "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
       "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
     ],
     "google-ai": [
       "https://blog.google/innovation-and-ai/technology/research/google-beam-expansion/",
@@ -333,7 +341,9 @@
       "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+      "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
     ],
     "nvidia": [
       "https://blogs.nvidia.com/blog/nvidia-life-sakeena-fiza/",
