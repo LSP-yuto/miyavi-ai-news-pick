@@ -214,7 +214,11 @@
       "https://openai.com/index/norad-tracks-santa-2026",
       "https://openai.com/index/meet-skydive",
       "https://openai.com/index/is-insurance-the-answer",
-      "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+      "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "https://openai.com/index/enterprise-ai-in-2027",
+      "https://openai.com/index/preserving-human-understanding",
+      "https://openai.com/business/customer-stories/mixi-codex",
+      "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
     ],
     "anthropic": [
       "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
@@ -327,7 +331,9 @@
       "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
+      "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
     ],
     "nvidia": [
       "https://blogs.nvidia.com/blog/nvidia-life-sakeena-fiza/",
@@ -556,7 +562,8 @@
       "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/",
       "https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/",
       "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
-      "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/"
+      "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
+      "https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/"
     ],
     "sakana": [
       "https://sakana.ai/frontier-intelligence-group/",
@@ -707,7 +714,8 @@
       "https://sakana.ai/sakana-defense/",
       "https://sakana.ai/startup-program/",
       "https://sakana.ai/sakana-ai-app/",
-      "https://sakana.ai/hitachi-sakanaai/"
+      "https://sakana.ai/hitachi-sakanaai/",
+      "https://sakana.ai/sakana-code-release/"
     ]
   }
 }
