@@ -223,7 +223,9 @@
       "https://openai.com/index/dynamic-weird-machine-programming",
       "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+      "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "https://openai.com/index/global-post-election-report",
+      "https://openai.com/business/customer-stories/perfectted"
     ],
     "anthropic": [
       "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
@@ -349,7 +351,10 @@
       "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
     ],
     "nvidia": [
       "https://blogs.nvidia.com/blog/nvidia-life-sakeena-fiza/",
