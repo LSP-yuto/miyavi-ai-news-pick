@@ -230,7 +230,9 @@
       "https://openai.com/index/how-we-built-intelligent-ui",
       "https://openai.com/index/introducing-gpt-live-1-2",
       "https://openai.com/index/faster-inference-with-etched",
-      "https://openai.com/index/market-beyond-your-means"
+      "https://openai.com/index/market-beyond-your-means",
+      "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "https://openai.com/business/customer-stories/qodo"
     ],
     "anthropic": [
       "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
@@ -274,7 +276,8 @@
       "https://www.anthropic.com/news/risk-report-updates",
       "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "https://www.anthropic.com/news/model-hardware-standard-arm"
+      "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research"
     ],
     "deepmind": [
       "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
