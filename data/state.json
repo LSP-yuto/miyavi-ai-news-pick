@@ -232,7 +232,11 @@
       "https://openai.com/index/faster-inference-with-etched",
       "https://openai.com/index/market-beyond-your-means",
       "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "https://openai.com/business/customer-stories/qodo"
+      "https://openai.com/business/customer-stories/qodo",
+      "https://openai.com/index/voyager",
+      "https://openai.com/index/gpt-ada-physics",
+      "https://openai.com/index/next-generation-game-development",
+      "https://openai.com/index/introducing-gpt-6-2-cyber"
     ],
     "anthropic": [
       "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
@@ -277,7 +281,8 @@
       "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "https://www.anthropic.com/news/updating-claudes-constitution"
     ],
     "deepmind": [
       "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
@@ -363,7 +368,8 @@
       "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
       "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
       "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
     ],
     "nvidia": [
       "https://blogs.nvidia.com/blog/nvidia-life-sakeena-fiza/",
@@ -599,7 +605,8 @@
       "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
       "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
       "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-      "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"
+      "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
     ],
     "sakana": [
       "https://sakana.ai/frontier-intelligence-group/",
