@@ -236,7 +236,8 @@
       "https://openai.com/index/voyager",
       "https://openai.com/index/gpt-ada-physics",
       "https://openai.com/index/next-generation-game-development",
-      "https://openai.com/index/introducing-gpt-6-2-cyber"
+      "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
     ],
     "anthropic": [
       "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
@@ -282,7 +283,8 @@
       "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "https://www.anthropic.com/news/model-hardware-standard-arm",
       "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "https://www.anthropic.com/news/updating-claudes-constitution"
+      "https://www.anthropic.com/news/updating-claudes-constitution",
+      "https://www.anthropic.com/news/piloting-a-speed-limit"
     ],
     "deepmind": [
       "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
