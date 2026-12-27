@@ -1,0 +1,19 @@
+[
+  {
+    "source_id": "deepmind",
+    "source_name": "Google DeepMind",
+    "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "published": "2026-12-27T14:50:31+00:00",
+    "importance": 4,
+    "headline": "Geminiに暗号解析対策機能を実装、AIの安全性を強化",
+    "fact": "Google DeepMindがGeminiに対して、暗号解析に関する専門的なセキュリティ対策機能を追加した。これにより、AIが暗号関連の有害な用途に利用されるリスクを低減する仕組みが組み込まれた可能性がある。",
+    "why": "AIが高度な計算能力を持つ以上、暗号解析など悪用されやすい領域への対策は、AIツールの信頼性と規制対応の重要な要素になってきている。セキュリティ対策の透明性は、ユーザーと企業の双方にとって重要だ。",
+    "for_agency": "顧客にGeminiを導入・推奨する際、セキュリティ機能の充実をセールスポイントにできそうだ。特に金融や情報セキュリティに関心の高い業種には、安全性の強化が信頼構築につながる可能性がある。",
+    "for_solo": "個人でAIツールを活用する際、セキュリティ対策が組み込まれていることは安心材料になるかもしれない。ただし、ツール側の制限が自分の用途を制約しないか事前確認が必要と考えられる。",
+    "tags": [
+      "Google DeepMind",
+      "Gemini",
+      "暗号解析"
+    ]
+  }
+]
